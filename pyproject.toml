@@ -1,0 +1,20 @@
+[project]
+name = "model"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.136.1",
+    "ollama>=0.6.2",
+    "openpyxl>=3.1.5",
+    "pandas>=3.0.3",
+    "pdf2image>=1.17.0",
+    "pillow>=12.2.0",
+    "pymupdf>=1.27.2.3",
+    "pypdf2>=3.0.1",
+    "python-docx>=1.2.0",
+    "python-multipart>=0.0.29",
+    "requests>=2.34.2",
+    "uvicorn>=0.47.0",
+]
